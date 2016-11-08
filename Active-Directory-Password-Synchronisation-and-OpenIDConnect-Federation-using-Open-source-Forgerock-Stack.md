@@ -18,4 +18,4 @@
  3. Oracle Virtual Box Manager installed and Windows VM created(This is required so that you can use windows VM as a client which can join AD domain.You will also need this if you need to install windows server 2012 on a virtual machine).
  4. To install Windows Server 2012 using Virtual box please refer [http://blogs.getcertifiedgetahead.com/windows-server-8-virtual/](http://blogs.getcertifiedgetahead.com/windows-server-8-virtual/)
  5. Set up Domain Controller on Windows server 2012 please refer [http://social.technet.microsoft.com/wiki/contents/articles/12370.windows-server-2012-set-up-your-first-domain-controller-step-by-step.aspx](http://social.technet.microsoft.com/wiki/contents/articles/12370.windows-server-2012-set-up-your-first-domain-controller-step-by-step.aspx)
- 6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain.
+ 6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain(You can create user by logging into Windows Server and then search for "Active Directory Users and Computers" and that should popup AD browser).
