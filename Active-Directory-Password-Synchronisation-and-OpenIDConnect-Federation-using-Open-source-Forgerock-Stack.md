@@ -37,4 +37,4 @@ In real world this user will be created by reconciling data from Active director
 
 `curl --header "Content-Type: application/json" --header "X-OpenIDM-Username : openidm-admin" --header "X-     OpenIDM-Password : openidm-admin" --request POST --data '{"userName":"nitinprabhu","accountStatus":"active","givenName":"nitin","sn":"prabhu","cn":"Nitin     Prabhu","mail":"nitin@dummy.co.uk"}' "http://localhost:8080/openidm/managed/user?_action=create"`
 
-4.  Create a mapping 
+4.  //TODO--Create a mapping 
