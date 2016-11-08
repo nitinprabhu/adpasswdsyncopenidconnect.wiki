@@ -21,4 +21,14 @@
  6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain(You can create user by logging into Windows Server and then search for "Active Directory Users and Computers" and that should popup AD browser).
  7. Connect windows client to join an AD Domain as by default it will be connected to WORKGROUP.Please refer [http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/](http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/)
 
-* Once you above prerequisite softwares installed we will need to follow below steps to configure password sync AD --> OpenIDM --->OpenDJ and then federate using OpenAM (OpenID Connect Client --> OpenAM -->OpenDJ)
+* Once you above prerequisite softwares installed we will need to follow below steps to configure password sync (AD --> OpenIDM --->OpenDJ) and then federate using OpenAM to use AD credentials(OpenID Connect Client --> OpenAM -->OpenDJ).
+  1. Install OpenDJ with LDAPS enabled.Refer forgerock docs for details [https://backstage.forgerock.com/docs/opendj/3/install-guide#chap-install](https://backstage.forgerock.com/docs/opendj/3/install-guide#chap-install).
+ During installation choose the option create a base DN and also choose the option to create the base entry(Do not select the option to leave the database empty)
+
+ 2. Unzip [OpenIDM 3.1](https://backstage.forgerock.com/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0#list) into a folder and configure an ldap connector to connect to OpenDJ installed in above step.
+Refer [https://backstage.forgerock.com/docs/openidm/3.1/integrators-guide/chap-resource-conf#ldap-connector] (https://backstage.forgerock.com/docs/openidm/3.1/integrators-guide/chap-resource-conf#ldap-connector)
+to configure a generic ldap connector.
+Configuring an ldap connector means connecting OpenIDM to OpenDJ through OpenICF Connectors.OpenIDM provides many connectors to connect to external resource.
+You can also set up the connector through OpenIDM admin UI.
+By default OpenIDM uses OrientDB as internal repository(Not recommended for production usage).
+3. 
