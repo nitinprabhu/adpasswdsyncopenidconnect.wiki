@@ -1,4 +1,4 @@
-# Introduction:
+
 * This project will outlines how we can synchronise password changes from Active Directory to LDAP and then federate using OpenIDConnect client based on Forgerock stack.
 * We will be using below Forgerock Products(You need to create an account on Forgerock backstage site to download below products)
   1.  [Active Directory Password Sync Plugin 1.1.0]  (https://backstage.forgerock.com/downloads/OpenIDM/Password%20Sync%20Plugins/1.1.0/Active%20Directory%20Password%20Sync%20Plugin#list)
