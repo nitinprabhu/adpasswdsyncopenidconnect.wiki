@@ -1,10 +1,10 @@
 
 * This project will outlines how we can synchronise password changes from Active Directory to LDAP and then federate using OpenIDConnect client based on Forgerock stack.
 * We will be using below Forgerock Products(You need to create an account on Forgerock backstage site to download below products)
-  1.  [Active Directory Password Sync Plugin 1.1.0]  (https://backstage.forgerock.com/downloads/OpenIDM/Password%20Sync%20Plugins/1.1.0/Active%20Directory%20Password%20Sync%20Plugin#list)
-  2. [OpenIDM 3.1](https://backstage.forgerock.com/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0#list)
-  3. [OpenDJ 3.0](https://backstage.forgerock.com/downloads/OpenDJ/OpenDJ%20Enterprise/3.0.0/OpenDJ%203%20Zip#list)
-  4. [OpenAM 13.0 WAR](https://backstage.forgerock.com/downloads/OpenAM/OpenAM%20Enterprise/13.0.0/OpenAM%2013/war#list)
+  1.  [Active Directory Password Sync Plugin 1.1.0]  (https://backstage.forgerock.com/downloads/OpenIDM/Password%20Sync%20Plugins/1.1.0/Active%20Directory%20Password%20Sync%20Plugin#list) -->Password sync plugin captures password changes in plain text before it is hashed in AD and sends it to OpenIDM over encrypted channel.
+  2. [OpenIDM 3.1](https://backstage.forgerock.com/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0#list) -->OpenIDM is synchronisation engine which synchronises data(including passwords) to external resources such as LDAP,database etc.
+  3. [OpenDJ 3.0](https://backstage.forgerock.com/downloads/OpenDJ/OpenDJ%20Enterprise/3.0.0/OpenDJ%203%20Zip#list)-->LDAP Directory server which is forked from OpenLDAP.
+  4. [OpenAM 13.0 WAR](https://backstage.forgerock.com/downloads/OpenAM/OpenAM%20Enterprise/13.0.0/OpenAM%2013/war#list)-->OpenAM is access management which provides federation services and also acts like a Identity provider connecting to a custom backend such as OpenDJ for authenticating users.
 
 * You will also need below softwares to test the flow
  1. Oracle Virtual Box Manager
@@ -21,3 +21,4 @@
  6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain(You can create user by logging into Windows Server and then search for "Active Directory Users and Computers" and that should popup AD browser).
  7. Connect windows client to join an AD Domain as by default it will be connected to WORKGROUP.Please refer [http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/](http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/)
 
+* Once you above prerequisite installed we will need to follow below steps to configure password sync between AD and OpenIDM.
