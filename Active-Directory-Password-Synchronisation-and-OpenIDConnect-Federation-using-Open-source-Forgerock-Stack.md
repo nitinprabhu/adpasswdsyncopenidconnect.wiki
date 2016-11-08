@@ -29,6 +29,12 @@
 Refer [https://backstage.forgerock.com/docs/openidm/3.1/integrators-guide/chap-resource-conf#ldap-connector] (https://backstage.forgerock.com/docs/openidm/3.1/integrators-guide/chap-resource-conf#ldap-connector)
 to configure a generic ldap connector.
 Configuring an ldap connector means connecting OpenIDM to OpenDJ through OpenICF Connectors.OpenIDM provides many connectors to connect to external resource.
-You can also set up the connector through OpenIDM admin UI.
-By default OpenIDM uses OrientDB as internal repository(Not recommended for production usage).
-3. 
+You can also set up the connector through OpenIDM Admin UI.
+By default OpenIDM uses OrientDB as internal repository which is not recommended for production but is good for evaluation.
+
+3.  Create a managed user in OpenIDM through curl command.This managed user is the same user which is available in Active directory and who will be logging through windows machine connected to AD domain.
+In real world this user will be created by reconciling data from Active directory to OpenIDM using Active directory connector.But for evaluation we can use below curl command
+
+`curl --header "Content-Type: application/json" --header "X-OpenIDM-Username : openidm-admin" --header "X-     OpenIDM-Password : openidm-admin" --request POST --data '{"userName":"nitinprabhu","accountStatus":"active","givenName":"nitin","sn":"prabhu","cn":"Nitin     Prabhu","mail":"nitin@dummy.co.uk"}' "http://localhost:8080/openidm/managed/user?_action=create"`
+
+4.  Create a mapping 
