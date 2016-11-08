@@ -21,4 +21,4 @@
  6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain(You can create user by logging into Windows Server and then search for "Active Directory Users and Computers" and that should popup AD browser).
  7. Connect windows client to join an AD Domain as by default it will be connected to WORKGROUP.Please refer [http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/](http://www.howtogeek.com/99381/it-how-to-join-machines-to-your-active-directory-domain/)
 
-* Once you above prerequisite installed we will need to follow below steps to configure password sync between AD and OpenIDM.
+* Once you above prerequisite softwares installed we will need to follow below steps to configure password sync AD --> OpenIDM --->OpenDJ and then federate using OpenAM (OpenID Connect Client --> OpenAM -->OpenDJ)
