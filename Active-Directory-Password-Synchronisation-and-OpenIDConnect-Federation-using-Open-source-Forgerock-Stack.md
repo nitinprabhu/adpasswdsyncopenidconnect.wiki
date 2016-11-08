@@ -1,0 +1,21 @@
+# Introduction:
+* This project will outlines how we can synchronise password changes from Active Directory to LDAP and then federate using OpenIDConnect client based on Forgerock stack.
+* We will be using below Forgerock Products(You need to create an account on Forgerock backstage site to download below products)
+  1.  [Active Directory Password Sync Plugin 1.1.0]  (https://backstage.forgerock.com/downloads/OpenIDM/Password%20Sync%20Plugins/1.1.0/Active%20Directory%20Password%20Sync%20Plugin#list)
+  2. [OpenIDM 3.1](https://backstage.forgerock.com/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0#list)
+  3. [OpenDJ 3.0](https://backstage.forgerock.com/downloads/OpenDJ/OpenDJ%20Enterprise/3.0.0/OpenDJ%203%20Zip#list)
+  4. [OpenAM 13.0 WAR](https://backstage.forgerock.com/downloads/OpenAM/OpenAM%20Enterprise/13.0.0/OpenAM%2013/war#list)
+
+* You will also need below softwares to test the flow
+ 1. Oracle Virtual Box Manager
+ 2. Windows 10(64-bit) VM created using Virtual box(You may create any windows VM which is available)
+ 3. Active Directory Domain Controller(Windows Server 2012)
+ 4. Active Directory
+
+* Below steps needs to be completed before we proceed with password synchronisation
+ 1. Domain Controller running on Windows Server 2012 with AD Directory service up and running.
+ 2. User created on Active directory(We will use this user to login into Windows machine connected to AD domain).
+ 3. Oracle Virtual Box Manager installed and Windows VM created(This is required so that you can use windows VM as a client which can join AD domain.You will also need this if you need to install windows server 2012 on a virtual machine).
+ 4. To install Windows Server 2012 using Virtual box please refer [http://blogs.getcertifiedgetahead.com/windows-server-8-virtual/](http://blogs.getcertifiedgetahead.com/windows-server-8-virtual/)
+ 5. Set up Domain Controller on Windows server 2012 please refer [http://social.technet.microsoft.com/wiki/contents/articles/12370.windows-server-2012-set-up-your-first-domain-controller-step-by-step.aspx](http://social.technet.microsoft.com/wiki/contents/articles/12370.windows-server-2012-set-up-your-first-domain-controller-step-by-step.aspx)
+ 6. A user created in Active Directory who can login via windows machine connected to Active Directory Domain.
