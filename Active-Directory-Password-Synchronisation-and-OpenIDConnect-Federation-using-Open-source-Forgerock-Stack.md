@@ -51,7 +51,7 @@ You just need to set one way mapping i.e from managed user to LDAP(In the sample
 Generate the ad-pwd-plugin-localhost.p12 cert before proceeding with the installation as you need to browse the path of the P12 cert file during installation.
 If you need to reinstall the agent then please make sure you delete everything under registry > HKEY_LOCAL_MACHINE > SOFTWARE > ForgeRock > OpenIDM > PasswordSync.
 
- 6 .This completes the setup for password synchronisation from AD-->OpenIDM Internal Repository(managed user)-->OpenDJ.
+ 6. This completes the setup for password synchronisation from AD-->OpenIDM Internal Repository(managed user)-->OpenDJ.
 
 ## Testing the setup
 
@@ -70,4 +70,8 @@ If you need to reinstall the agent then please make sure you delete everything u
 3. Enable Tomcat manager roles to deploy OpenAM WAR through Tomcat UI or optionally you can deploy it manually b y placing the WAR in tomcat web apps folder.
 4. Before you deploy OpenAM WAR there are few environment changes which needs to be done. Refer [https://forgerock.org/openam/doc/bootstrap/install-guide/index.html#prepare-env](https://forgerock.org/openam/doc/bootstrap/install-guide/index.html#prepare-env) for details.
 5. Once the OpenAM WAR is deployed launch the application to configure OpenAM to use OpenDJ(to which AD passwords are synchronised) as backend for authentication.Refer [https://forgerock.org/openam/doc/bootstrap/install-guide/index.html#configure-openam-custom](https://forgerock.org/openam/doc/bootstrap/install-guide/index.html#configure-openam-custom) for details.
-6. Now you can login into OpenAM using AD credentials
+6. Now you can login into OpenAM using AD credentials.
+
+### Configuring OpenID Connect client in OpenAM
+
+* Refer [https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start] (https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start) to configure Open
