@@ -1,1 +1,0 @@
-Copyright Hippo Digital
