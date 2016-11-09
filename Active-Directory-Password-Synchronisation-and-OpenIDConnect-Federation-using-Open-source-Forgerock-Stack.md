@@ -74,4 +74,8 @@ If you need to reinstall the agent then please make sure you delete everything u
 
 ### Configuring OpenID Connect client in OpenAM
 
-* Refer [https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start] (https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start) to configure Open
+* Refer [https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start] (https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+Quick+Start) to configure OpenID Connect client.
+* Finally Windows user can now access other applications through OpenID Connect Client using windows credentials.
+
+Hope this information is useful.
+
